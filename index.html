@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gomis Word</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+height:100vh;
+overflow:hidden;
+}
+
+.contenedor{
+display:flex;
+height:100vh;
+width:100vw;
+}
+
+/* Lado izquierdo imagen */
+.imagen{
+width:50%;
+height:100%;
+}
+
+.imagen img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* Lado derecho */
+.derecha{
+width:50%;
+background:#b79bb5;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* Título */
+h1{
+color:white;
+font-size:60px;
+margin-bottom:40px;
+}
+
+/* Botón */
+.boton{
+background:#a786c9;
+padding:15px 60px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+.boton:hover{
+background:#c4a5c5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="imagen">
+<img src="gomisportada.png">
+</div>
+
+<div class="derecha">
+<h1>Gomis Word</h1>
+
+<a class="boton" href="inicio.html">
+ENTRA
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

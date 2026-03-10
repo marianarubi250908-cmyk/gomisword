@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gomis Word</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#b79bb5;
+overflow:hidden;
+font-family:Arial, sans-serif;
+}
+
+/* contenedor horizontal */
+.contenedor{
+display:flex;
+gap:80px;
+}
+
+/* pelotas grandes */
+.pelota{
+width:260px;
+height:260px;
+border-radius:50%;
+transition:0.4s;
+cursor:pointer;
+}
+
+/* animación */
+.pelota:hover{
+transform:translateY(-40px) scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<a href="danza.html">
+<img src="pelota1.png" class="pelota" alt="Danza">
+</a>
+
+<a href="estudios.html">
+<img src="pelota2.png" class="pelota" alt="Estudios">
+</a>
+
+<a href="vida.html">
+<img src="pelota3.png" class="pelota" alt="Vida personal">
+</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Estudios</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#b79bb5;
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.contenedor{
+display:flex;
+gap:60px;
+align-items:center;
+}
+
+/* lado izquierdo */
+
+.izquierda{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+}
+
+.imagen{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+}
+
+/* cuadro pendientes */
+
+.pendientes{
+background:#9c6aa4;
+padding:30px;
+border-radius:20px;
+color:white;
+width:320px;
+text-align:center;
+}
+
+.pendientes h2{
+font-size:35px;
+margin-bottom:10px;
+}
+
+/* lado derecho */
+
+.derecha{
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+/* cuadros links */
+
+.cuadro{
+background:#9c6aa4;
+color:white;
+padding:30px;
+border-radius:20px;
+font-size:28px;
+text-align:center;
+width:260px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.cuadro:hover{
+background:#875a8e;
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="izquierda">
+
+<img src="pelota2.png" class="imagen">
+
+<div class="pendientes">
+
+<h2>Pendientes</h2>
+
+<!-- ✏️ AQUÍ CAMBIAS LOS PENDIENTES CUANDO TENGAS -->
+<p>No hay pendientes</p>
+
+</div>
+
+</div>
+
+<div class="derecha">
+
+<a class="cuadro" href="https://classroom.google.com/" target="_blank">
+Classroom aquí
+</a>
+
+<a class="cuadro" href="https://docs.google.com/document/d/1P1GwL3g5oLep7T5v3mkdlrfL3q5GXeh6Wn_jEssPqKU/edit?usp=sharing" target="_blank">
+Exámenes aquí
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
